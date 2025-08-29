@@ -1,0 +1,13 @@
+/* src/App.css */
+
+/* This ensures the root container of our app takes up the full screen height */
+#root {
+  height: 100vh;
+  width: 100%;
+}
+
+/* This targets the map container itself, making it fill its parent (#root) */
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+}
